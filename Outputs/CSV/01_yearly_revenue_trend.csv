@@ -1,0 +1,5 @@
+order_year,total_sales,total_profit,profit_margin_pct,total_orders,active_customers,prev_year_sales,yoy_sales_growth_pct
+2020,484247.5,49543.97,10.23,969,99,,
+2021,470532.51,61618.6,13.1,1038,99,484247.5,-2.83
+2022,608473.83,81726.93,13.43,1310,99,470532.51,29.32
+2023,733947.02,93507.51,12.74,1692,99,608473.83,20.62

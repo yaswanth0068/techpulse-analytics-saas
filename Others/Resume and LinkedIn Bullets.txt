@@ -1,0 +1,19 @@
+- Built an end-to-end SaaS analytics pipeline (Python, SQL, Power BI, Excel) 
+  analyzing 9,994 transactions across 99 B2B clients, identifying a discount 
+  policy flaw causing 100% loss rates on deals discounted 41%+
+
+- Designed a custom 5-dimension customer health scoring model (profit margin, 
+  loyalty, discount dependency, loss rate, revenue size) that tiered 99 
+  enterprise accounts, surfacing that 84% were At-Risk or Critical despite 
+  51.6% revenue growth
+
+- Wrote SQL analysis using CTEs and window functions (RANK, LAG, cumulative 
+  SUM) to deliver Pareto and YoY growth analysis for leadership decision-making
+
+- Developed an interactive 4-page Power BI dashboard with custom DAX measures 
+  and a star-schema data model, enabling real-time monitoring of revenue, 
+  customer health, and discount impact
+
+- Delivered stakeholder-ready Excel reporting (openpyxl) with conditional 
+  formatting and embedded charts, translating technical findings into a 
+  CFO-readable executive summary

@@ -1,0 +1,20 @@
+Q: Walk me through this project.
+>	Structure your answer as: business problem → what you found → what you built → what you'd recommend. Don't start with "I used Python and SQL" — start with the discounting story. Tools are secondary to the insight.
+
+Q: Why did you build a custom health score instead of using a churn model?
+>	Be honest: the dataset has no churn/cancellation field, so you can't train a supervised model against a real label. A weighted, explainable score using business logic is more honest and more useful to stakeholders who need to understand why a customer scored low — not just that they did. This is actually a strength, not a limitation, if you explain it well.
+
+Q: How did you decide on the weights for your health score (25/20/20/20/15)?
+>	They reflect business judgment — profit margin weighted highest because it's the most direct signal of account health. Acknowledge this is a limitation (Section 5 of your final report covers this) and that in a real company you'd validate weights against actual churn outcomes if that data existed.
+
+Q: What was the most surprising finding?
+> 	The 100% loss rate on 41%+ discounts. Most people expect "discounts hurt margin" — the surprise is the cliff-edge nature of it: there's no gradual decline, it's binary. That's a much stronger story than "discounts are bad."
+
+Q: What would you do differently with more time/data?
+>	Mention: actual churn/renewal data to validate the health model, subscription-level data (MRR/ARR) instead of transactional, and time-series forecasting for revenue projection.
+
+Q: Why SQLite instead of PostgreSQL/MySQL?
+>	Lightweight, no setup needed, runs inside the notebook for full reproducibility — appropriate for a portfolio project of this scale. You'd mention you're comfortable with PostgreSQL/MySQL syntax differences if asked.
+
+Q: How would this scale to a real company with millions of rows?
+>	Talk about moving SQL analysis to a proper warehouse (Snowflake/BigQuery/Postgres), incremental loading instead of full reload, and Power BI DirectQuery instead of Import mode for live data.

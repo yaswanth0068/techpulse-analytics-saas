@@ -1,0 +1,6 @@
+dimension,weight
+score_margin,0.25
+score_consistency,0.2
+score_discount,0.2
+score_loss,0.2
+score_revenue,0.15
